@@ -1,0 +1,18 @@
+[include mainsail.cfg]
+
+[mcu]
+canbus_uuid: 74b8fdf77163
+# serial: /dev/serial/by-id/usb-katapult_stm32g0b1xx_3600280009504B4633373520-if00
+
+[virtual_sdcard]
+path: /home/pi/printer_data/gcodes
+on_error_gcode: CANCEL_PRINT
+
+[printer]
+kinematics: none
+max_velocity: 1000
+max_accel: 1000
+
+
+[mcu sht36]
+canbus_uuid: 26b62e949283
