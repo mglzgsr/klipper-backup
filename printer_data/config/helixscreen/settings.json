@@ -62,17 +62,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 52,
-        "phases": {
-          "BED_MESH": 29,
-          "Z_TILT": 87
-        },
-        "temp_bucket": 2,
-        "timestamp": 1795951595,
-        "total": 220,
-        "window": 1
-      },
-      {
         "heating": 44,
         "phases": {
           "BED_MESH": 46,
@@ -234,14 +223,26 @@
         "timestamp": 1797006515,
         "total": 275,
         "window": 1
+      },
+      {
+        "heating": 69,
+        "phases": {
+          "BED_MESH": 36,
+          "HOMING": 27,
+          "Z_TILT": 97
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797008318,
+        "total": 248,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"hair_dryer_thing-v3_0.2mm_PLA_Voron Trident 300_39m8s.gcode\",\"job_id\":\"000042\",\"object_height\":43.4,\"start_time\":1797006240.3463342}",
-        "outlines": "{\"filename\":\"hair_dryer_thing-v3_0.2mm_PLA_Voron Trident 300_39m8s.gcode\",\"objects\":[[[92.4,153.8],[172.8,153.8],[172.8,212.9],[92.4,212.9]]]}"
+        "last_occupied": "{\"filename\":\"hair_dryer_thing-v3_0.2mm_PLA_Voron Trident 300_39m22s.gcode\",\"job_id\":\"000043\",\"object_height\":43.4,\"start_time\":1797008069.7317579}",
+        "outlines": "{\"filename\":\"hair_dryer_thing-v3_0.2mm_PLA_Voron Trident 300_39m22s.gcode\",\"objects\":[[[149.5,146.9],[229.9,146.9],[229.9,205.9],[149.5,205.9]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -355,20 +356,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 38.80111111107745
+            "used_h": 39.4680555555156
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 38.80111111107745
+            "used_h": 39.4680555555156
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 38.80111111107745
+            "used_h": 39.4680555555156
           }
         },
-        "total_h": 38.80111111107745
+        "total_h": 39.4680555555156
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -479,10 +480,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.4423452317714691
+        "heat_rate": 0.5043131113052368
       },
       "heater_bed": {
-        "heat_rate": 2.5743837356567383
+        "heat_rate": 2.6979527473449707
       }
     }
   },
