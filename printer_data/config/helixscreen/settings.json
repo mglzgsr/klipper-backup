@@ -59,6 +59,12 @@
   "motion": {
     "jog_mode": 1
   },
+  "plugin_self_heal": {
+    "relinked_for": "",
+    "restarted_for_bundled": "1.4.4",
+    "restarted_for_reported": "1.4.3",
+    "restarted_moonraker": "704b1833-6f48-4555-84e0-da0aa7658e56/198052@102340669"
+  },
   "print_start_history": {
     "entries": [
       {
@@ -302,7 +308,7 @@
             "temperature_sensor cartographer_coil",
             "temperature_sensor cartographer"
           ],
-          "timestamp": "2026-12-12T13:34:10Z"
+          "timestamp": "2026-12-12T13:34:25Z"
         },
         "optional": []
       },
