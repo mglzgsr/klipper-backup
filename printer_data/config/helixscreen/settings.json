@@ -68,17 +68,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 44,
-        "phases": {
-          "BED_MESH": 46,
-          "Z_TILT": 99
-        },
-        "temp_bucket": 2,
-        "timestamp": 1795965852,
-        "total": 260,
-        "window": 1
-      },
-      {
         "heating": 65,
         "phases": {
           "BED_MESH": 49,
@@ -241,13 +230,24 @@
         "timestamp": 1797267839,
         "total": 374,
         "window": 1
+      },
+      {
+        "heating": 147,
+        "phases": {
+          "BED_MESH": 42,
+          "Z_TILT": 107
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797268691,
+        "total": 311,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"clicky_clack_door_limiter_150mm_350_0.2mm_ABS_Voron Trident 300_34m57s.gcode\",\"job_id\":\"000049\",\"object_height\":10.6,\"start_time\":1797267464.9914882}",
+        "last_occupied": "{\"filename\":\"clicky_clack_door_limiter_150mm_350_0.2mm_ABS_Voron Trident 300_34m57s.gcode\",\"job_id\":\"00004A\",\"object_height\":10.6,\"start_time\":1797268380.0434363}",
         "outlines": "{\"filename\":\"clicky_clack_door_limiter_150mm_350_0.2mm_ABS_Voron Trident 300_34m57s.gcode\",\"objects\":[[[154.0,101.8],[154.1,101.0],[154.6,100.3],[161.7,95.2],[166.1,95.2],[173.6,102.6],[173.9,103.3],[196.0,245.3],[196.0,246.1],[195.7,246.6],[190.5,253.5],[186.3,254.8],[177.6,251.9],[176.9,251.1],[176.2,248.8],[154.0,104.1],[154.0,101.8]]]}"
       },
       "default_macros": {
@@ -362,20 +362,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 42.86249999992801
+            "used_h": 43.46833333325563
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 42.86249999992801
+            "used_h": 43.46833333325563
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 42.86249999992801
+            "used_h": 43.46833333325563
           }
         },
-        "total_h": 42.86249999992801
+        "total_h": 43.46833333325563
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -486,10 +486,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.4664771854877472
+        "heat_rate": 0.4815036356449127
       },
       "heater_bed": {
-        "heat_rate": 1.9992049932479858
+        "heat_rate": 1.6074845790863037
       }
     }
   },
